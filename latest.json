@@ -1,7 +1,7 @@
 {
   "version": "0.1.4",
   "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.4/manju-studio-v0.1.4-win64.zip",
-  "sha256": "af72a89ba98d08b9bd3e8643417f7909cf24c74ed19af7a1eb8e903647b52b61",
+  "sha256": "9fc65a3e25662a1db66e7836b7f0de967804f844f684bda80b63dfba288251da",
   "notes": "UI 对照 LUMEN 打磨:68 个 SVG 图标 + IconButton 原语;修复打开项目时 Workspace 白屏(stageState 未定义);后端 API 无变更",
   "published_at": "2026-11-29"
 }
