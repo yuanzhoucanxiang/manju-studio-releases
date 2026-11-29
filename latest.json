@@ -1,7 +1,7 @@
 {
-  "version": "0.1.2",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.2/manju-studio-v0.1.2-win64.zip",
-  "sha256": "3f9a2c2c888b4307e04a38caa62d2a05e45d0697ca1c307a817e2df35268791f",
-  "notes": "修复: 更新后主进程未退出导致更新脚本等待死锁",
+  "version": "0.1.3",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.3/manju-studio-v0.1.3-win64.zip",
+  "sha256": "ced37b829c467f5f55823a4b8404b591ed09981f630d6de100740e0caffe2f29",
+  "notes": "改进: 更新清单改走 GitHub API(无 CDN 缓存,发版即时可见)",
   "published_at": "2026-11-29"
 }
