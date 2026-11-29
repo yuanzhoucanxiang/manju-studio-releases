@@ -1,7 +1,7 @@
 {
-  "version": "0.1.0",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.0/manju-studio-v0.1.0-win64.zip",
-  "sha256": "194dfdd34c3aee0ef970a5cd66f2c26cfeeefffc835537574e2727482df60ac1",
-  "notes": "首发版本",
+  "version": "0.1.1",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.1/manju-studio-v0.1.1-win64.zip",
+  "sha256": "77d8d87414eb68808021ea6fc41061aa0fda152bdcebbd0a026d2df8048cda67",
+  "notes": "新增: 自动更新(检查/一键更新,data 目录不受影响)",
   "published_at": "2026-11-29"
 }
