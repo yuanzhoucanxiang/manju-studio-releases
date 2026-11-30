@@ -1,7 +1,7 @@
 {
-  "version": "0.1.15",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.15/manju-studio-v0.1.15-win64.zip",
-  "sha256": "4a11beda5ed844aa0f40896ba066dba7c37a3dd5eb121d903585a2c20dd4b622",
-  "notes": "长片/CG 工作台 MVP:长片分幕/预算/分镜表/按幕生产/单幕预览;CG 简报/AI 拆镜/关键帧/逐镜 I2V/联系表;首页四类型创建;修复 CG 空场景拆镜崩溃;48 项测试通过。",
+  "version": "0.1.16",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.16/manju-studio-v0.1.16-win64.zip",
+  "sha256": "a0a99160c9596f0cba9496196ce963a0d2dafadb0ff805fb0be9f5a1b0553faa",
+  "notes": "CG 单镜参考图选择器:搜索 LUMEN、添加/移除参考(≤4,只引用不复制),变更后关键帧标脏;49 项测试通过。",
   "published_at": "2026-11-30"
 }
