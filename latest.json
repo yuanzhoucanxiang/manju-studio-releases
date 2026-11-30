@@ -1,7 +1,7 @@
 {
-  "version": "0.1.25",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.25/manju-studio-v0.1.25-win64.zip",
-  "sha256": "4d800063b0243c71e93fb357b7f4a3c3a9704e30ba6476c4a24e74787af4066c",
-  "notes": "全局任务/设置入口(任务数红点);分镜镜头墙:4 列缩略图、筛选全选、批量设为定稿/取消定稿;长片幕改名/合并/拆分延续。53 项测试通过。",
+  "version": "0.1.26",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.26/manju-studio-v0.1.26-win64.zip",
+  "sha256": "e37b4deec87b5998c2c8f497ab75638fc2c007988d129903c5155d6d47d093c2",
+  "notes": "CG 简报页支持导入镜头 JSON(数组或 shots 数组,可带 LUMEN 参考 id);零项目首页新增三步引导;延续镜头墙与全局任务入口。",
   "published_at": "2026-12-01"
 }
