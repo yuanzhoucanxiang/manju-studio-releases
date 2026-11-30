@@ -1,7 +1,7 @@
 {
-  "version": "0.1.19",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.19/manju-studio-v0.1.19-win64.zip",
-  "sha256": "aa824ba96055aa82f1bfc39246d512dbacc6db6e2164a3d5627113f356366617",
-  "notes": "前端对照概念图统一:亮银白卡表面与红条导航、首页状态药丸/字数、分镜三列+时间码+红星、任务页阶段/进度条/排队位次、系列页角色库/场景库/统计与文本识别保存;52 项测试通过。",
-  "published_at": "2026-11-30"
+  "version": "0.1.20",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.20/manju-studio-v0.1.20-win64.zip",
+  "sha256": "e30653883bd867dda4167d1556bc460f2ff676dfa6bbdb41556f87891d282e56",
+  "notes": "概念图 UI 细节收口：统一首页、资产库、任务、设置、系列、资产工坊、长片、CG 与成片工作台；补充加载骨架、筛选面板、进度与过期状态反馈。",
+  "published_at": "2026-12-01"
 }
