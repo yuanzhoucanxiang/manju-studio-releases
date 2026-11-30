@@ -1,7 +1,7 @@
 {
-  "version": "0.1.16",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.16/manju-studio-v0.1.16-win64.zip",
-  "sha256": "a0a99160c9596f0cba9496196ce963a0d2dafadb0ff805fb0be9f5a1b0553faa",
-  "notes": "CG 单镜参考图选择器:搜索 LUMEN、添加/移除参考(≤4,只引用不复制),变更后关键帧标脏;49 项测试通过。",
+  "version": "0.1.17",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.17/manju-studio-v0.1.17-win64.zip",
+  "sha256": "9f145a45567e0149351c947ad331157b353edd2d1a1cc24681f3d1faec8ee2df",
+  "notes": "背景音乐:BGM 上传/音量/移除,重新合成时自动循环混入,配音保持原音量;单幕预览与整片都生效;52 项测试通过。",
   "published_at": "2026-11-30"
 }
