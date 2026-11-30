@@ -1,7 +1,7 @@
 {
-  "version": "0.1.21",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.21/manju-studio-v0.1.21-win64.zip",
-  "sha256": "5d2303d57a230a08b6fa5477073a9a80e3f322afde902092e5ccc61977267a60",
-  "notes": "资产库改为 LUMEN 同型瀑布流：原始比例、最短列布局、极端长图顶部裁切、星级渐进显示；保留筛选、分页、详情与相似图。",
+  "version": "0.1.22",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.22/manju-studio-v0.1.22-win64.zip",
+  "sha256": "a4aa0d2191eaac7de01ee3f840b851b0201ecbea3437d7ebd8931b4a75fd4382",
+  "notes": "资产确认锁定:资产页/详情抽屉可确认锁定,锁定后重抽/上传/编辑/历史回滚需先解锁;force 补齐保留锁定资产;资产页待确认计数与批量锁定。53 项测试通过。",
   "published_at": "2026-12-01"
 }
