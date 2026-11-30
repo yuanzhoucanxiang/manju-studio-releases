@@ -1,7 +1,7 @@
 {
-  "version": "0.1.23",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.23/manju-studio-v0.1.23-win64.zip",
-  "sha256": "cbc5dfd1cad986f40fcef5b4f88094c863809ecbf65487888da6f1c79806614b",
-  "notes": "分镜新增待重抽/待改词筛选与徽章;系列集支持上移/下移排序;作品库批量选择/全选/删除(运行中跳过,output 保留)。53 项测试通过。",
+  "version": "0.1.24",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.24/manju-studio-v0.1.24-win64.zip",
+  "sha256": "06557ee6c66a3461a3a88f8fe048b7b604edcb0684219478c6514628fcc1785f",
+  "notes": "长片分幕增强:幕改名/梗概、合并到上一幕、按半数镜头拆分新幕;系列集排序、分镜待重抽/待改词筛选、作品库批量清理延续。",
   "published_at": "2026-12-01"
 }
