@@ -1,7 +1,7 @@
 {
-  "version": "0.1.17",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.17/manju-studio-v0.1.17-win64.zip",
-  "sha256": "9f145a45567e0149351c947ad331157b353edd2d1a1cc24681f3d1faec8ee2df",
-  "notes": "背景音乐:BGM 上传/音量/移除,重新合成时自动循环混入,配音保持原音量;单幕预览与整片都生效;52 项测试通过。",
+  "version": "0.1.18",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.18/manju-studio-v0.1.18-win64.zip",
+  "sha256": "cb600c5cfc2f014a0915a619114e0962d71a32ebdc44a09687a0f7c68742c5c1",
+  "notes": "长片工作台:幕时间线视图(按计划时长/镜数/缩略图,点击定位)与幕上移/下移排序;时间线基于现有幕与分镜,不额外调用模型。",
   "published_at": "2026-11-30"
 }
