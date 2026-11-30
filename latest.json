@@ -1,7 +1,7 @@
 {
-  "version": "0.1.12",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.12/manju-studio-v0.1.12-win64.zip",
-  "sha256": "029cab5fe6ab4616fdba26148e450f353d17a8ca5f564f05fc16a370758d5459",
-  "notes": "按实际使用做 UX 修复:计费透明(创建页/补齐前确认)、重合成语义澄清、失败项目可修复、ESC 关抽屉、项目状态筛选、概览可点击跳转",
+  "version": "0.1.13",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.13/manju-studio-v0.1.13-win64.zip",
+  "sha256": "8499b2a0e52b7414549929f45d69daa1ec041271937ea7e8e01da29f000df9c8",
+  "notes": "品牌名统一为 Development:去掉「漫剧生产台」旧描述(窗口/浏览器标题/首页/启动页/说明/README);技术标识(exe/仓库/data)不变",
   "published_at": "2026-11-30"
 }
