@@ -1,7 +1,7 @@
 {
-  "version": "0.1.14",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.14/manju-studio-v0.1.14-win64.zip",
-  "sha256": "0a935629fdac1496578ac2fb44094d3699aad35c85aae211ae898d3735a95ec6",
-  "notes": "系列/多集与小说自动分集;①剧本双栏与首页拖放;资产/关键帧历史版本;单并发队列与排队取消;④成片 SRT 下载与最近 5 版成片归档;LUMEN 统一资产库;长片幕/CG 后端 API(界面后续接入);暗色主题细节修复。",
+  "version": "0.1.15",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.15/manju-studio-v0.1.15-win64.zip",
+  "sha256": "4a11beda5ed844aa0f40896ba066dba7c37a3dd5eb121d903585a2c20dd4b622",
+  "notes": "长片/CG 工作台 MVP:长片分幕/预算/分镜表/按幕生产/单幕预览;CG 简报/AI 拆镜/关键帧/逐镜 I2V/联系表;首页四类型创建;修复 CG 空场景拆镜崩溃;48 项测试通过。",
   "published_at": "2026-11-30"
 }
