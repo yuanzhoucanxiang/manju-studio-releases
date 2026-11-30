@@ -1,7 +1,7 @@
 {
-  "version": "0.1.8",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.8/manju-studio-v0.1.8-win64.zip",
-  "sha256": "0649c3b5bf7c93c6e2ffbaf3fdc809197166ec8ad5b19239365e988563aef1a1",
-  "notes": "启动动画:暗房显影(红灯呼吸+相纸+画面逐渐显影+显影液扫过),桌面版先显启动页再无缝切入应用",
+  "version": "0.1.9",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.9/manju-studio-v0.1.9-win64.zip",
+  "sha256": "7451982150118dd2baf51b0b9bab88e81643b880821943e2061d86bb2363953b",
+  "notes": "启动动画改版:去掉具象插画,整个界面从模糊/过曝中显影到清晰(暗房红光+颗粒+药液扫光);启动页仅保留品牌待机",
   "published_at": "2026-11-30"
 }
