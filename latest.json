@@ -1,7 +1,7 @@
 {
-  "version": "0.1.13",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.13/manju-studio-v0.1.13-win64.zip",
-  "sha256": "8499b2a0e52b7414549929f45d69daa1ec041271937ea7e8e01da29f000df9c8",
-  "notes": "品牌名统一为 Development:去掉「漫剧生产台」旧描述(窗口/浏览器标题/首页/启动页/说明/README);技术标识(exe/仓库/data)不变",
+  "version": "0.1.14",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.14/manju-studio-v0.1.14-win64.zip",
+  "sha256": "0a935629fdac1496578ac2fb44094d3699aad35c85aae211ae898d3735a95ec6",
+  "notes": "系列/多集与小说自动分集;①剧本双栏与首页拖放;资产/关键帧历史版本;单并发队列与排队取消;④成片 SRT 下载与最近 5 版成片归档;LUMEN 统一资产库;长片幕/CG 后端 API(界面后续接入);暗色主题细节修复。",
   "published_at": "2026-11-30"
 }
