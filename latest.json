@@ -1,7 +1,7 @@
 {
-  "version": "0.1.22",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.22/manju-studio-v0.1.22-win64.zip",
-  "sha256": "a4aa0d2191eaac7de01ee3f840b851b0201ecbea3437d7ebd8931b4a75fd4382",
-  "notes": "资产确认锁定:资产页/详情抽屉可确认锁定,锁定后重抽/上传/编辑/历史回滚需先解锁;force 补齐保留锁定资产;资产页待确认计数与批量锁定。53 项测试通过。",
+  "version": "0.1.23",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.23/manju-studio-v0.1.23-win64.zip",
+  "sha256": "cbc5dfd1cad986f40fcef5b4f88094c863809ecbf65487888da6f1c79806614b",
+  "notes": "分镜新增待重抽/待改词筛选与徽章;系列集支持上移/下移排序;作品库批量选择/全选/删除(运行中跳过,output 保留)。53 项测试通过。",
   "published_at": "2026-12-01"
 }
