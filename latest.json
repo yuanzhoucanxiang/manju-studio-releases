@@ -1,7 +1,7 @@
 {
-  "version": "0.1.18",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.18/manju-studio-v0.1.18-win64.zip",
-  "sha256": "cb600c5cfc2f014a0915a619114e0962d71a32ebdc44a09687a0f7c68742c5c1",
-  "notes": "长片工作台:幕时间线视图(按计划时长/镜数/缩略图,点击定位)与幕上移/下移排序;时间线基于现有幕与分镜,不额外调用模型。",
+  "version": "0.1.19",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.19/manju-studio-v0.1.19-win64.zip",
+  "sha256": "aa824ba96055aa82f1bfc39246d512dbacc6db6e2164a3d5627113f356366617",
+  "notes": "前端对照概念图统一:亮银白卡表面与红条导航、首页状态药丸/字数、分镜三列+时间码+红星、任务页阶段/进度条/排队位次、系列页角色库/场景库/统计与文本识别保存;52 项测试通过。",
   "published_at": "2026-11-30"
 }
