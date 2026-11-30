@@ -1,7 +1,7 @@
 {
-  "version": "0.1.24",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.24/manju-studio-v0.1.24-win64.zip",
-  "sha256": "06557ee6c66a3461a3a88f8fe048b7b604edcb0684219478c6514628fcc1785f",
-  "notes": "长片分幕增强:幕改名/梗概、合并到上一幕、按半数镜头拆分新幕;系列集排序、分镜待重抽/待改词筛选、作品库批量清理延续。",
+  "version": "0.1.25",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.25/manju-studio-v0.1.25-win64.zip",
+  "sha256": "4d800063b0243c71e93fb357b7f4a3c3a9704e30ba6476c4a24e74787af4066c",
+  "notes": "全局任务/设置入口(任务数红点);分镜镜头墙:4 列缩略图、筛选全选、批量设为定稿/取消定稿;长片幕改名/合并/拆分延续。53 项测试通过。",
   "published_at": "2026-12-01"
 }
