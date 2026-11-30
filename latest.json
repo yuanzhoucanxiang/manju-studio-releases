@@ -1,7 +1,7 @@
 {
   "version": "0.1.11",
   "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.11/manju-studio-v0.1.11-win64.zip",
-  "sha256": "d392d39e4679b8e067bd527dd6cf0ff9474e3eb9280db772d95211e584ece9e6",
-  "notes": "项目改为合集:点项目进入合集页(成片/概要/角色/场景/分镜/成片分区),再从合集进入生产;首页卡片补资产统计",
+  "sha256": "6a07da15115c940b91583033d99f5881453fb2ecd897dead0e31ad1865b63260",
+  "notes": "项目改为合集:点项目进入合集页(成片预览/概要/角色/场景/分镜),再从合集进入生产;首页卡片补资产统计",
   "published_at": "2026-11-30"
 }
