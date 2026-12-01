@@ -1,7 +1,7 @@
 {
-  "version": "0.1.28",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.28/manju-studio-v0.1.28-win64.zip",
-  "sha256": "59a99af294dabdf169fedd965ba7190598edb0ec66c4e5a10bf2440461c9df69",
-  "notes": "更新链路修复:下载进度/校验/重试已通;重启安装时 PowerShell 以 CREATE_BREAKAWAY_FROM_JOB 脱离父进程,解决更新脚本被一起结束导致不替换/不重启的问题。",
+  "version": "0.1.29",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.29/manju-studio-v0.1.29-win64.zip",
+  "sha256": "d721510bd03017e6059ef6bb1d8d7ee8a7818ac058a22014f3c84714d7f7ce7c",
+  "notes": "更新安装改用 Windows 任务计划程序拉起替换脚本,彻底脱离应用进程/Job;下载进度、sha256 校验、网络重试与失败重试保持;脚本结束自动清理任务。",
   "published_at": "2026-12-01"
 }
