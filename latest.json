@@ -1,7 +1,7 @@
 {
-  "version": "0.1.29",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.29/manju-studio-v0.1.29-win64.zip",
-  "sha256": "d721510bd03017e6059ef6bb1d8d7ee8a7818ac058a22014f3c84714d7f7ce7c",
-  "notes": "更新安装改用 Windows 任务计划程序拉起替换脚本,彻底脱离应用进程/Job;下载进度、sha256 校验、网络重试与失败重试保持;脚本结束自动清理任务。",
+  "version": "0.1.30",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.30/manju-studio-v0.1.30-win64.zip",
+  "sha256": "39dabe2c810b86005df91dbd706a45f936d5be5277fb37f9700eb514c90f417f",
+  "notes": "更新链路最终修复:任务计划程序拉起替换脚本,脱离应用 Job;下载进度/sha256/重试/失败重试;侧栏可滚动避免更新卡被裁切。",
   "published_at": "2026-12-01"
 }
