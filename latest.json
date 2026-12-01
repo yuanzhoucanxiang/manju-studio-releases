@@ -1,7 +1,7 @@
 {
-  "version": "0.1.26",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.26/manju-studio-v0.1.26-win64.zip",
-  "sha256": "e37b4deec87b5998c2c8f497ab75638fc2c007988d129903c5155d6d47d093c2",
-  "notes": "CG 简报页支持导入镜头 JSON(数组或 shots 数组,可带 LUMEN 参考 id);零项目首页新增三步引导;延续镜头墙与全局任务入口。",
+  "version": "0.1.27",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.27/manju-studio-v0.1.27-win64.zip",
+  "sha256": "f38d0511b3c5dcbca9c0fd5592753ecb304e3e39ed68e9095bda10255779370f",
+  "notes": "更新链路对照 LUMEN 重做:静默检查/下载进度/网络重试/已就绪后重启安装;PowerShell 替换脚本解决中文路径;data 目录保留。",
   "published_at": "2026-12-01"
 }
