@@ -1,7 +1,7 @@
 {
-  "version": "0.1.30",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.30/manju-studio-v0.1.30-win64.zip",
-  "sha256": "39dabe2c810b86005df91dbd706a45f936d5be5277fb37f9700eb514c90f417f",
-  "notes": "更新链路最终修复:任务计划程序拉起替换脚本,脱离应用 Job;下载进度/sha256/重试/失败重试;侧栏可滚动避免更新卡被裁切。",
+  "version": "0.1.31",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.31/manju-studio-v0.1.31-win64.zip",
+  "sha256": "098f559326d34d5975bfc8f3e00701172224c734838a64b8ad22182f8235b29b",
+  "notes": "本地工程保障(多档缩略图/操作回退/备份恢复/AI建议先审后用)+前端缺陷清零与深度打磨(短剧创建422/项目资产LUMEN替换/深链/队列展开/预算OSS可编辑/成片自动保存/双主题校准)",
   "published_at": "2026-12-01"
 }
