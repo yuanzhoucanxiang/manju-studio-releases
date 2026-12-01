@@ -1,7 +1,7 @@
 {
-  "version": "0.1.31",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.31/manju-studio-v0.1.31-win64.zip",
-  "sha256": "098f559326d34d5975bfc8f3e00701172224c734838a64b8ad22182f8235b29b",
-  "notes": "本地工程保障(多档缩略图/操作回退/备份恢复/AI建议先审后用)+前端缺陷清零与深度打磨(短剧创建422/项目资产LUMEN替换/深链/队列展开/预算OSS可编辑/成片自动保存/双主题校准)",
+  "version": "0.1.32",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.32/manju-studio-v0.1.32-win64.zip",
+  "sha256": "289ea91f4250141e47e8089dd155c36b432ff70d99239e5cd2213ada91fc9405",
+  "notes": "独立内置资产库(脱离外部 LUMEN 文档混入，支持上传/去重/离线相似图/树状筛选/可撤销归档/按需 LUMEN 导入)；对照概念图全景视觉打磨(同心圆角层级、亮银阳极氧化拉丝金属与暗银枪灰质感、胶囊开关、左侧发光定位竖条、今日费用状态卡)；全站布局比例校准(侧栏 196px、影院 16:9 合集封面与角色/场景并排、5:4 分镜审片窗、长片合幕总览+多轨时间线+通高检查器、CG 主从双栏+联系表、设置页 860px 限宽与任务终端日志)。",
   "published_at": "2026-12-01"
 }
