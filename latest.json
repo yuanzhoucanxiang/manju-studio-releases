@@ -1,7 +1,7 @@
 {
-  "version": "0.1.37",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.37/manju-studio-v0.1.37-win64.zip",
-  "sha256": "23b0ed66a78c2e2c853ffd9fef746d1dc4c39022c816d787ae30666259feb5ba",
-  "notes": "资产工坊 v4.5 核心队列 Phase D-H 全量合入：1) 单作品严格隔离、资产库零拷贝复用与非破坏旧数据审计；2) 人物三视图/场景平视广角/道具单体三类首轮基线、报价确认生成与独立初审状态机；3) 外部图片三意图导入、SHA-256 单次托管去重、references 非标脏参考边、固定哈希锚点与四层来源；4) 派生差异模型、父版本锁定、结果零继承与 prompt 彻底重装配；5) 场景信息包、两段式分镜缺口补位、候选双图对比、乐观锁事务回填与 1080x680 场景焦点模式。",
+  "version": "0.1.38",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.38/manju-studio-v0.1.38-win64.zip",
+  "sha256": "2eccf1e0494502da736f12c1f3901e7f107b0c429043a581ba35d41098563e2a",
+  "notes": "轮 129-130 统一 API 与本地/云端工作流接入升级：5 能力热生效设置页（免重启）、国内官方直连优先通用 LLM、多模态复用 VLM + 1x1 真读图探针与工坊报价反推、生图 6 线路与视频 I2V 3 线路主备管理、RunningHub 云端生图/视频与本地 ComfyUI 免 OSS 工作流直连（pytest 96 passed + Playwright 27 截图/0 错误）。",
   "published_at": "2026-12-02"
 }
