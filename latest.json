@@ -1,7 +1,7 @@
 {
-  "version": "0.1.32",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.32/manju-studio-v0.1.32-win64.zip",
-  "sha256": "289ea91f4250141e47e8089dd155c36b432ff70d99239e5cd2213ada91fc9405",
-  "notes": "独立内置资产库(脱离外部 LUMEN 文档混入，支持上传/去重/离线相似图/树状筛选/可撤销归档/按需 LUMEN 导入)；对照概念图全景视觉打磨(同心圆角层级、亮银阳极氧化拉丝金属与暗银枪灰质感、胶囊开关、左侧发光定位竖条、今日费用状态卡)；全站布局比例校准(侧栏 196px、影院 16:9 合集封面与角色/场景并排、5:4 分镜审片窗、长片合幕总览+多轨时间线+通高检查器、CG 主从双栏+联系表、设置页 860px 限宽与任务终端日志)。",
-  "published_at": "2026-12-01"
+  "version": "0.1.33",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.33/manju-studio-v0.1.33-win64.zip",
+  "sha256": "4b6ed63732850b12e3b905539d38856c37a632550d2eb747a34431b0e09ff4f1",
+  "notes": "轮 106–108：桌面端实操深打磨（全站应用内银盐确认弹窗、顶栏居中胶囊 Toast、工作台进度/失败重试/剧本纸面重构）；节点式资产工坊 v3.6 全案（按项目大分类、人物/道具/场景/纯白底场景部件、自动泛洪去白底、16:9 2D 拼贴构图板、画布直出/滚轮缩放/橡皮筋连线/点击编辑边/多选组合、母版锁定与上游更新提醒、零费用 AI 拆解白底部件与项目双向导入回流）。",
+  "published_at": "2026-12-02"
 }
