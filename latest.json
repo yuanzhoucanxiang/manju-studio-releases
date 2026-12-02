@@ -1,7 +1,7 @@
 {
-  "version": "0.1.36",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.36/manju-studio-v0.1.36-win64.zip",
-  "sha256": "d2b4492ed2e3193096e4aeff4eb73b91bc154023e8a912bf01518dd340d6cd1f",
-  "notes": "1. 全站按钮去重与专业单源信息架构收敛(移除重复全局浮动入口与侧栏三重重复,新增 nodes/componentPart/syncLayers/hand/magnet 语义图标,合并设置页重复 OSS 表单); 2. 全站资产操作防误触(资产库/工坊画布与网格/工作台资产卡统一单击选中、双击或显式入口开详情,修复工坊拖节点松手误弹抽屉); 3. 借鉴 LUMEN 升级全站响应手感(Preview 级光标锚点缩放/拖拽/队列切图/顶栏打星 Lightbox,0ms 乐观更新不跳滚动,卡片左下角直点打星,多选/橡皮筋框选批量栏,2D 空间方向键导航,对角取景刻度与 80ms 按压回弹); 4. 资产工坊画布全面对标 LUMEN 白板(直接滚轮锚点缩放、动态点阵、Space/中键平移、选择/抓手切换、框选多节点与整组移动、1px 智能磁吸对齐线、6 向对齐/等距分布、方向键精调、40 步 Ctrl+Z/Y 布局撤销重做与双击空白居中适配)",
+  "version": "0.1.37",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.37/manju-studio-v0.1.37-win64.zip",
+  "sha256": "23b0ed66a78c2e2c853ffd9fef746d1dc4c39022c816d787ae30666259feb5ba",
+  "notes": "资产工坊 v4.5 核心队列 Phase D-H 全量合入：1) 单作品严格隔离、资产库零拷贝复用与非破坏旧数据审计；2) 人物三视图/场景平视广角/道具单体三类首轮基线、报价确认生成与独立初审状态机；3) 外部图片三意图导入、SHA-256 单次托管去重、references 非标脏参考边、固定哈希锚点与四层来源；4) 派生差异模型、父版本锁定、结果零继承与 prompt 彻底重装配；5) 场景信息包、两段式分镜缺口补位、候选双图对比、乐观锁事务回填与 1080x680 场景焦点模式。",
   "published_at": "2026-12-02"
 }
