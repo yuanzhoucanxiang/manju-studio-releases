@@ -1,7 +1,7 @@
 {
-  "version": "0.1.38",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.38/manju-studio-v0.1.38-win64.zip",
-  "sha256": "2eccf1e0494502da736f12c1f3901e7f107b0c429043a581ba35d41098563e2a",
-  "notes": "轮 129-130 统一 API 与本地/云端工作流接入升级：5 能力热生效设置页（免重启）、国内官方直连优先通用 LLM、多模态复用 VLM + 1x1 真读图探针与工坊报价反推、生图 6 线路与视频 I2V 3 线路主备管理、RunningHub 云端生图/视频与本地 ComfyUI 免 OSS 工作流直连（pytest 96 passed + Playwright 27 截图/0 错误）。",
+  "version": "0.1.39",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.39/manju-studio-v0.1.39-win64.zip",
+  "sha256": "68cf4687c87f039b22014df1a2a05cd98c00a17d92a95dd19fd1c03161101765",
+  "notes": "轮 131 资产工坊体验精修：重构 252x242px 内嵌圆角胶片画框节点、人物 center 20% 构图与单行防折行操作栏（亮/暗银双主题精调）；补齐画布节点与空白处原生右键菜单；节点详情抽屉重构为 创作 / 关联与来源 / 验收与管理 3 分段渐进披露、口语化白话命名与 420ms 延迟悬停解释气泡（pytest 96 passed + Playwright 29 截图/0 错误）。",
   "published_at": "2026-12-02"
 }
