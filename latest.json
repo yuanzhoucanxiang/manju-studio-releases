@@ -1,7 +1,7 @@
 {
-  "version": "0.1.41",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.41/manju-studio-v0.1.41-win64.zip",
-  "sha256": "47cef08e16890fda27d4dd5650b4fb7a92d81bee6f87fea3d210b7bbd9d3ea95",
-  "notes": "轮 133 全站动效流畅度与黑白银盐胶片暗房材质精修：统一物理减速/弹簧动效曲线并清除高频重绘、工坊画布平滑运镜/自动排布滑行/拖拽抬升/Agent 新节点脉冲高亮、Toast 两段式退场与视图/Tab 平滑切换、全站浮层半透明磨砂玻璃与双主题细腻相纸/400 ISO 银盐胶片颗粒纹理、暗色主题重塑为纯粹黑白银盐暗房胶片质感（35mm 齿孔空封面、深黑看片台画布、铂银高光）及全套按压/聚焦/连线微反馈。",
+  "version": "0.1.42",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.42/manju-studio-v0.1.42-win64.zip",
+  "sha256": "9225dd99466958f42a3d198372bcd10ef073f30ab542ec49eaecb41757fa86df",
+  "notes": "统一「作品库」与系列全闭环(Phase J1+J2):合并唯一「作品库」入口、默认叠层系列卡与分集搜索穿透、空白快建与风格包直选、作品/系列原生右键菜单、任意单作一键无损升级系列与解散还原、系列总览双锚点母版绑定与工坊零拷贝复用、多集勾选报价确认批量排队、可选 LLM 语义分集及 Agent/MCP 系列编排工具",
   "published_at": "2026-12-03"
 }
