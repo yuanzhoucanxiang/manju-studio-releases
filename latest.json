@@ -1,7 +1,7 @@
 {
-  "version": "0.1.39",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.39/manju-studio-v0.1.39-win64.zip",
-  "sha256": "68cf4687c87f039b22014df1a2a05cd98c00a17d92a95dd19fd1c03161101765",
-  "notes": "轮 131 资产工坊体验精修：重构 252x242px 内嵌圆角胶片画框节点、人物 center 20% 构图与单行防折行操作栏（亮/暗银双主题精调）；补齐画布节点与空白处原生右键菜单；节点详情抽屉重构为 创作 / 关联与来源 / 验收与管理 3 分段渐进披露、口语化白话命名与 420ms 延迟悬停解释气泡（pytest 96 passed + Playwright 29 截图/0 错误）。",
-  "published_at": "2026-12-02"
+  "version": "0.1.40",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.40/manju-studio-v0.1.40-win64.zip",
+  "sha256": "25101c8c49db0f4eefb0ab4118023e4bfb7a2a04ade5aabbfd8df1de9708d08a",
+  "notes": "轮 132 本机 Agent 控制面与内置 MCP：默认关闭的本机 API（高级）设置卡片（脱敏 Token、一键复制 MCP JSON / curl、自动放行限额与审计记录）、零额外进程的内置 Streamable HTTP /mcp（9 个高层工具）、/api/agent/* 高层编排与付费 dry_run 报价护栏、纯标准库 scripts/dev_cli.py、全站 5 视图 SSE 实时联动刷新与底栏 Agent API 指示灯。",
+  "published_at": "2026-12-03"
 }
