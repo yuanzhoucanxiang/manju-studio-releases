@@ -1,7 +1,7 @@
 {
-  "version": "0.1.40",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.40/manju-studio-v0.1.40-win64.zip",
-  "sha256": "25101c8c49db0f4eefb0ab4118023e4bfb7a2a04ade5aabbfd8df1de9708d08a",
-  "notes": "轮 132 本机 Agent 控制面与内置 MCP：默认关闭的本机 API（高级）设置卡片（脱敏 Token、一键复制 MCP JSON / curl、自动放行限额与审计记录）、零额外进程的内置 Streamable HTTP /mcp（9 个高层工具）、/api/agent/* 高层编排与付费 dry_run 报价护栏、纯标准库 scripts/dev_cli.py、全站 5 视图 SSE 实时联动刷新与底栏 Agent API 指示灯。",
+  "version": "0.1.41",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.41/manju-studio-v0.1.41-win64.zip",
+  "sha256": "47cef08e16890fda27d4dd5650b4fb7a92d81bee6f87fea3d210b7bbd9d3ea95",
+  "notes": "轮 133 全站动效流畅度与黑白银盐胶片暗房材质精修：统一物理减速/弹簧动效曲线并清除高频重绘、工坊画布平滑运镜/自动排布滑行/拖拽抬升/Agent 新节点脉冲高亮、Toast 两段式退场与视图/Tab 平滑切换、全站浮层半透明磨砂玻璃与双主题细腻相纸/400 ISO 银盐胶片颗粒纹理、暗色主题重塑为纯粹黑白银盐暗房胶片质感（35mm 齿孔空封面、深黑看片台画布、铂银高光）及全套按压/聚焦/连线微反馈。",
   "published_at": "2026-12-03"
 }
