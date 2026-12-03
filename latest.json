@@ -1,7 +1,7 @@
 {
-  "version": "0.1.44",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.44/manju-studio-v0.1.44-win64.zip",
-  "sha256": "68d772f08243cefd253472fa135ab8fc9375aef0d4104e29556c83ca6cf916b3",
-  "notes": "16/24px 小尺寸减法稿落地(16px soft_ratio 0.790→0.312、blobs 4→2);图标栅格化改走 Playwright 通道并加小尺寸验收闸门;发版自动重生成契约快照。112 项测试通过。",
+  "version": "0.1.45",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.45/manju-studio-v0.1.45-win64.zip",
+  "sha256": "8051f57a9d11cf892041354e0b4f0772382579f2666e037f75f87b373328d9c6",
+  "notes": "小窗口(窄视口)自适应:≤1100px 全站主侧栏自动收成图标轨、工具栏搜索框伸展、状态栏提示不裁切;作品库入场动画根因修复:批量操作条贴底、右键菜单落在点击处、抽屉只盖主区且底边停在状态栏;书名号全站去重:名称自带《》时不再重复包裹;列表视图栅格收紧",
   "published_at": "2026-12-03"
 }
