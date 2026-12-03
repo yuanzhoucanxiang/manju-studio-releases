@@ -1,7 +1,7 @@
 {
-  "version": "0.1.43",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.43/manju-studio-v0.1.43-win64.zip",
-  "sha256": "a2512442b4d4e9039cf7cb09132fd0c99fb13e36504f7f5379ac73fb68e18ea9",
-  "notes": "Phase K（K1-K5 本机 Agent 控制面加固、契约同源门禁、基线零费用提升、操作回退/幂等与打包目录自动发现）+ 品牌焕新（无外框负形显影胶片图标、曝光加载动效与 Development 命名统一）",
+  "version": "0.1.44",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.44/manju-studio-v0.1.44-win64.zip",
+  "sha256": "68d772f08243cefd253472fa135ab8fc9375aef0d4104e29556c83ca6cf916b3",
+  "notes": "16/24px 小尺寸减法稿落地(16px soft_ratio 0.790→0.312、blobs 4→2);图标栅格化改走 Playwright 通道并加小尺寸验收闸门;发版自动重生成契约快照。112 项测试通过。",
   "published_at": "2026-12-03"
 }
