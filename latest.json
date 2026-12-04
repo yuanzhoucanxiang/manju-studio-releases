@@ -1,7 +1,7 @@
 {
-  "version": "0.1.49",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.49/manju-studio-v0.1.49-win64.zip",
-  "sha256": "6ad561da7af47a7c67cd5ec6b6731ac7cb7b6dd8cdb3b1abebc9a30de7ad5b82",
-  "notes": "水面场涟漪重做(轮 170-178):注入改环形水冠、滴心改独立高光点、纯外行波初始条件,前 350ms 的过曝药丸与环内网格纹一并消失;工坊画布 pan/zoom 后重采 UI 矩形;液膜前沿与 UI 边界距离场整体接入。验证:pytest 121 passed、UI 回归 39 截图 0 控制台错误、契约与品牌门禁绿。",
+  "version": "0.1.50",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.50/manju-studio-v0.1.50-win64.zip",
+  "sha256": "7cf9cecd1c65762f7dc5f45dbe9ef056a33475bc7f054a9f52a207b5c2b94a35",
+  "notes": "",
   "published_at": "2026-12-04"
 }
