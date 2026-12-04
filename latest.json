@@ -1,7 +1,7 @@
 {
-  "version": "0.1.47",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.47/manju-studio-v0.1.47-win64.zip",
-  "sha256": "0b9069e73a50ac315e82a2090eb3352ee0b682904754b47c1c8995e411a406fb",
-  "notes": "Agent 接管动效系统(显影潮)落地:后端 phase 信号 + 前端四态状态机 + 状态栏潮汐指示 + 八个界面的对象层差异化 + 显影潮 + 涟漪;启动页动画优化(入场显影 / 曝光切线改单向涌潮 / 等待进度点);立项与设置呈现规范;修复:只读调用不再让状态栏闪「刚完成」、MCP 只读工具不再误判为「正在改」、系列卡被触碰时保留叠层效果、作品库响应 series 事件。pytest 121 passed / UI 回归 39 截图 30 项检查。",
+  "version": "0.1.48",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.48/manju-studio-v0.1.48-win64.zip",
+  "sha256": "42a9bc9dce33b4dbb33d42aef68e4fec60ecda8727ae2db94ded9a431e19ee34",
+  "notes": "v0.1.48 · 显影潮收敛到「浅显影盘」\n\n动效\n- 涌潮收窄成一道液面反光脊:去泡沫、去高频、短尾迹,整段约 1.4 秒,只在 Agent 从静到动时播一次\n- 静默思考时画布完全干净,只有全站材质的微光呼吸;动手时涟漪像滴管,锁在对象 1.5 倍半径内\n- 材质按锋线空间顺序依次点亮(卡片边框环 / 侧栏 / 状态栏 / 面包屑),不再全站同时亮\n- 围观秩序感:有对象显影时,周围卡片只在朝向它的边缘映出环境反光\n- 对象级相纸显影 + 数值定影:封面先以潜影出现再浮出真实色彩;数值旧值淡去、新值变锐利\n\n修复\n- 修掉一个自 v4.30 起的根因:mix-blend-mode 在应用层叠上下文内不生效,水面场此前一直是普通合成,亮银「显脏」由此而来\n\n验证\n- 全量 UI 回归 39 张截图 / 0 控制台错误 / 30 项检查;后端 121 passed;契约门禁与品牌门禁绿",
   "published_at": "2026-12-04"
 }
