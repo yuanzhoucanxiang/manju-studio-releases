@@ -1,7 +1,7 @@
 {
-  "version": "0.1.46",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.46/manju-studio-v0.1.46-win64.zip",
-  "sha256": "26de86f81c3aa5ce7a45dde9a33663fb9195ce58943fa0c9ba67434d7e06e9e6",
-  "notes": "默认创作线落地:新建首屏收敛为「剧名 + 类型 + 资产起点」,创建不再自动排队,出图前先给预计张数与金额(首次全链生产报价确认);作品库按「待我决定 / 进行中 / 已成片」重排,补创作阶段徽章与可点「下一步」;修复空白作品落地三处断链(①剧本可直接贴剧本、基线与补齐接口不再 400/500);画幅新增 21:9、默认 16:9;细节打磨:作品内与系列页补齐 21:9、首次引导与新定位对齐、列表视图与卡片视图信息对齐。后端 pytest 118 passed,契约门禁与品牌门禁绿,UI 回归 37 截图 / 0 错误 / 28 项检查。",
+  "version": "0.1.47",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.47/manju-studio-v0.1.47-win64.zip",
+  "sha256": "0b9069e73a50ac315e82a2090eb3352ee0b682904754b47c1c8995e411a406fb",
+  "notes": "Agent 接管动效系统(显影潮)落地:后端 phase 信号 + 前端四态状态机 + 状态栏潮汐指示 + 八个界面的对象层差异化 + 显影潮 + 涟漪;启动页动画优化(入场显影 / 曝光切线改单向涌潮 / 等待进度点);立项与设置呈现规范;修复:只读调用不再让状态栏闪「刚完成」、MCP 只读工具不再误判为「正在改」、系列卡被触碰时保留叠层效果、作品库响应 series 事件。pytest 121 passed / UI 回归 39 截图 30 项检查。",
   "published_at": "2026-12-04"
 }
