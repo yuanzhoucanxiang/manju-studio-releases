@@ -1,7 +1,7 @@
 {
-  "version": "0.1.50",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.50/manju-studio-v0.1.50-win64.zip",
-  "sha256": "7cf9cecd1c65762f7dc5f45dbe9ef056a33475bc7f054a9f52a207b5c2b94a35",
-  "notes": "潜影改为「图像自显影」:撤掉覆盖层,直接驱动缩略图自身的灰度 / 亮度 / 对比 / 暖调与不透明度;封面首次出现走全潜影,其余 Agent 写操作只做轻显影;全潜影跟随水面前锋做斜向遮罩,潮停即撤。\n\n峰值上色:锋线峰色改暖铂,闪层按主题上色(亮银暖金 / 暗银冷青);接缝与边界场矩形跟随侧栏折叠 / 展开。\n\n修两处后端契约缺陷:import_script / import_local_files 事件显式带对象 id,work_asset 意图不再直接 500。\n\n验证:pytest 121 passed、UI 回归 39 截图 / 0 控制台错误 / 30 项检查、契约与品牌门禁绿。",
-  "published_at": "2026-12-04"
+  "version": "0.1.51",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.51/manju-studio-v0.1.51-win64.zip",
+  "sha256": "1fd188749f6c6ad0d1e904b754bca8c55c5ec1927bcb439c0fd74cd58b4e9dfe",
+  "notes": "v0.1.51:卡片液态化三层(液膜边框 / 表面流动光泽 / 轮廓鼓动)、轮廓几何形变(clip-path 裁出真实起伏的卡片轮廓)、涌潮水交融(锋线脊与卡边液膜按 smooth-min 融合)。涟漪与涌潮经过时,卡片边缘挂有厚度的液膜、轮廓真实起伏、锋线与卡边连成同一摊液体。另含轮 190 的接缝重采尾沿节流与数据到位重采。pytest 121 passed / UI 回归 39 截图 0 控制台错误 / 契约门禁与品牌门禁绿。",
+  "published_at": "2026-12-05"
 }
