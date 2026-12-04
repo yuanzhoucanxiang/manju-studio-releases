@@ -1,7 +1,7 @@
 {
-  "version": "0.1.48",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.48/manju-studio-v0.1.48-win64.zip",
-  "sha256": "42a9bc9dce33b4dbb33d42aef68e4fec60ecda8727ae2db94ded9a431e19ee34",
-  "notes": "v0.1.48 · 显影潮收敛到「浅显影盘」\n\n动效\n- 涌潮收窄成一道液面反光脊:去泡沫、去高频、短尾迹,整段约 1.4 秒,只在 Agent 从静到动时播一次\n- 静默思考时画布完全干净,只有全站材质的微光呼吸;动手时涟漪像滴管,锁在对象 1.5 倍半径内\n- 材质按锋线空间顺序依次点亮(卡片边框环 / 侧栏 / 状态栏 / 面包屑),不再全站同时亮\n- 围观秩序感:有对象显影时,周围卡片只在朝向它的边缘映出环境反光\n- 对象级相纸显影 + 数值定影:封面先以潜影出现再浮出真实色彩;数值旧值淡去、新值变锐利\n\n修复\n- 修掉一个自 v4.30 起的根因:mix-blend-mode 在应用层叠上下文内不生效,水面场此前一直是普通合成,亮银「显脏」由此而来\n\n验证\n- 全量 UI 回归 39 张截图 / 0 控制台错误 / 30 项检查;后端 121 passed;契约门禁与品牌门禁绿",
+  "version": "0.1.49",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.49/manju-studio-v0.1.49-win64.zip",
+  "sha256": "6ad561da7af47a7c67cd5ec6b6731ac7cb7b6dd8cdb3b1abebc9a30de7ad5b82",
+  "notes": "水面场涟漪重做(轮 170-178):注入改环形水冠、滴心改独立高光点、纯外行波初始条件,前 350ms 的过曝药丸与环内网格纹一并消失;工坊画布 pan/zoom 后重采 UI 矩形;液膜前沿与 UI 边界距离场整体接入。验证:pytest 121 passed、UI 回归 39 截图 0 控制台错误、契约与品牌门禁绿。",
   "published_at": "2026-12-04"
 }
