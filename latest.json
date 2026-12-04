@@ -1,7 +1,7 @@
 {
-  "version": "0.1.45",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.45/manju-studio-v0.1.45-win64.zip",
-  "sha256": "8051f57a9d11cf892041354e0b4f0772382579f2666e037f75f87b373328d9c6",
-  "notes": "小窗口(窄视口)自适应:≤1100px 全站主侧栏自动收成图标轨、工具栏搜索框伸展、状态栏提示不裁切;作品库入场动画根因修复:批量操作条贴底、右键菜单落在点击处、抽屉只盖主区且底边停在状态栏;书名号全站去重:名称自带《》时不再重复包裹;列表视图栅格收紧",
-  "published_at": "2026-12-03"
+  "version": "0.1.46",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.46/manju-studio-v0.1.46-win64.zip",
+  "sha256": "26de86f81c3aa5ce7a45dde9a33663fb9195ce58943fa0c9ba67434d7e06e9e6",
+  "notes": "默认创作线落地:新建首屏收敛为「剧名 + 类型 + 资产起点」,创建不再自动排队,出图前先给预计张数与金额(首次全链生产报价确认);作品库按「待我决定 / 进行中 / 已成片」重排,补创作阶段徽章与可点「下一步」;修复空白作品落地三处断链(①剧本可直接贴剧本、基线与补齐接口不再 400/500);画幅新增 21:9、默认 16:9;细节打磨:作品内与系列页补齐 21:9、首次引导与新定位对齐、列表视图与卡片视图信息对齐。后端 pytest 118 passed,契约门禁与品牌门禁绿,UI 回归 37 截图 / 0 错误 / 28 项检查。",
+  "published_at": "2026-12-04"
 }
