@@ -1,7 +1,7 @@
 {
-  "version": "0.1.52",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.52/manju-studio-v0.1.52-win64.zip",
-  "sha256": "cc4bd1dcd17d3229a8a9489d1ae7707309cd93a65fe08769dc4b5864b956529e",
-  "notes": "v0.1.52 · 水面场换成「纯净银盐 3D 光学」材质,显影潮放慢到 0.35 倍\n\n- 水面场整体替换为 Gemini Round 196b 3D 光学版:统一 3D 法线 + 菲涅尔透明 + 双瓣镜面高光 + 曲率焦散 + 偏移折射底影;暗银 / 亮银都是 Alpha-Over 合成,亮银不再显脏。\n- 显影潮连同缝隙液桥一起放慢到 0.35 倍:锋线扫过 1050ms → 3000ms,整段 1480ms → 4229ms;涟漪物理不变。\n- Canvas 2D 降级路径按新材质重做,并修掉两处 9px/格 采样问题(按格子中心采样、圆角区液膜压一档)。\n- 回归口径同步:涌潮时长断言改为 0.35 倍速。\n\n验证:pytest 121 passed / UI 回归 39 截图 0 控制台错误 / 契约门禁与品牌门禁全绿。",
+  "version": "0.1.53",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.53/manju-studio-v0.1.53-win64.zip",
+  "sha256": "fb5636c84a1c3e0d645bfa972f0f5b18fca572b7060c046ecc2abe48c71285b0",
+  "notes": "",
   "published_at": "2026-12-05"
 }
