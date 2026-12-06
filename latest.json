@@ -1,7 +1,7 @@
 {
-  "version": "0.1.57",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.57/manju-studio-v0.1.57-win64.zip",
-  "sha256": "7f985f75fcc89801f3e863071b49f3ad80fa69d96f261482396d60684bb95174",
-  "notes": "场景一致性管线与实践报告第十章 9/9 缺陷清零：室内外拆解与跨空间告警(BUG-7)、结构化机位编辑(BUG-8)、工坊写操作两层幂等(BUG-6)、书名号去重(BUG-1)、部件结构形态模板(BUG-2)、批量付费动作非阻塞受理与SSE(BUG-5)、409基线确认直达(BUG-3)、设置页暴露方舟2K长边(BUG-4)，以及§8.3c部件多视图views[]与拼贴mass/part/guide图层及规则36。",
+  "version": "0.1.58",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.58/manju-studio-v0.1.58-win64.zip",
+  "sha256": "68c4c10b6e068af790d86570b038fe3113ffed92f3879813dc70741a0e9338dd",
+  "notes": "v0.1.58: 场景资产 5 项打磨（多机位参考图入焦点胶片、view_metrics 机位量化指标内置后端与焦点 UI、分镜缺口按 scene_id 过滤与去重、补位草稿关联同作品 scene_part 锚点、既有部件一键绑定多视图）",
   "published_at": "2026-12-06"
 }
