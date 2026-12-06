@@ -1,7 +1,7 @@
 {
-  "version": "0.1.56",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.56/manju-studio-v0.1.56-win64.zip",
-  "sha256": "a9fa5a00985997780bff56352c8c302aadc66ec159d1b36a810d491ca3239fe4",
-  "notes": "轮 214–221 合入(2026-12-06):\n\n- BUG-9 定案:batch-nodes 的 edges 方向回显(holder_id / points_to_id / edge_semantics)与上游无图 warnings\n- 涌潮触发策略扩展到「每次开始动手」,带冷却与重入安全\n- 工坊新节点潜影判据改为「缩略图第一次出现」\n- 设置页新增「界面与动效」汇总开关(总开关 + 涌潮 / 水面场 / 对象层显影 / 潜影)\n- 工坊新节点落点规则 + 连线生长 + 节点从上游滑入\n- 入场动画 fill-mode 改 backwards(修复卡片位移 / 按压下沉 / 灯箱缩放被压死)\n- 按压反馈全量审计:37 处 hover 中性化加 :where(:not(:active)),瀑布流卡片改用独立 translate\n- 按钮过渡缺口:11 处 transition 简写补 transform\n\n验证:pytest 123 passed;npm run test:ui ok / 39 截图 / 0 控制台错误 / 30 项检查",
+  "version": "0.1.57",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.57/manju-studio-v0.1.57-win64.zip",
+  "sha256": "7f985f75fcc89801f3e863071b49f3ad80fa69d96f261482396d60684bb95174",
+  "notes": "场景一致性管线与实践报告第十章 9/9 缺陷清零：室内外拆解与跨空间告警(BUG-7)、结构化机位编辑(BUG-8)、工坊写操作两层幂等(BUG-6)、书名号去重(BUG-1)、部件结构形态模板(BUG-2)、批量付费动作非阻塞受理与SSE(BUG-5)、409基线确认直达(BUG-3)、设置页暴露方舟2K长边(BUG-4)，以及§8.3c部件多视图views[]与拼贴mass/part/guide图层及规则36。",
   "published_at": "2026-12-06"
 }
