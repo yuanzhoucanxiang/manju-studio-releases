@@ -1,7 +1,7 @@
 {
-  "version": "0.1.59",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.59/manju-studio-v0.1.59-win64.zip",
-  "sha256": "488ba0452561f13789e4887dae09634efc8e9726a557f0a03be82654f6304167",
-  "notes": "v0.1.59: 场景资产 Local Agent 控制面与 SSE 实时画布/焦点同步（新增 5 组 REST/MCP/CLI 场景控制接口、修复 observe view_id 映射、SceneFocusView 自动刷新与 StudioGraph updated_ids 高亮）",
+  "version": "0.1.60",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.60/manju-studio-v0.1.60-win64.zip",
+  "sha256": "369227f680d59fd9c83572138fbf0e42e25ead7cefc3cc0b6abf2c402d5c1568",
+  "notes": "工坊：新建节点叠在上层并避让重叠、Agent 动态面板与节点角标、顶栏工具条可折叠、文案去术语（轮 227）；修复补位多机位 prompt 继承广角与误出「状态变体」冲突 BUG-10 并完善实践报告第十七章（轮 228）；显影潮与 Agent 呼吸动效成本与连续性优化（轮 229）；PS 数字绘景拼贴流方案 B——分层 PSD 导出、绘景部件库、外部拼贴热回传、绘景深化罩染（轮 230）；涌潮与 Agent 呼吸可见强度各加强一档（轮 231）。",
   "published_at": "2026-12-06"
 }
