@@ -1,7 +1,7 @@
 {
-  "version": "0.1.60",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.60/manju-studio-v0.1.60-win64.zip",
-  "sha256": "369227f680d59fd9c83572138fbf0e42e25ead7cefc3cc0b6abf2c402d5c1568",
-  "notes": "工坊：新建节点叠在上层并避让重叠、Agent 动态面板与节点角标、顶栏工具条可折叠、文案去术语（轮 227）；修复补位多机位 prompt 继承广角与误出「状态变体」冲突 BUG-10 并完善实践报告第十七章（轮 228）；显影潮与 Agent 呼吸动效成本与连续性优化（轮 229）；PS 数字绘景拼贴流方案 B——分层 PSD 导出、绘景部件库、外部拼贴热回传、绘景深化罩染（轮 230）；涌潮与 Agent 呼吸可见强度各加强一档（轮 231）。",
+  "version": "0.1.61",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.61/manju-studio-v0.1.61-win64.zip",
+  "sha256": "bb7df6bb6e09f9986e0594ba531c19d4408dbab06889c870f96dca6b58cd5ae1",
+  "notes": "轮 232–237：画布左下角控制条收成胶囊、数字绘景部件六大类×八大场景原型拆解体系（含 90° 俯视地板材质与方舟全画幅）、暗银显影潮波列/不等距/泡沫带优化、资产工坊顶栏可搜索作品切换器与快捷导出 PSD 重构",
   "published_at": "2026-12-06"
 }
