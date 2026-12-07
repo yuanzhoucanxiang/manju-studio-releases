@@ -1,7 +1,7 @@
 {
-  "version": "0.1.61",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.61/manju-studio-v0.1.61-win64.zip",
-  "sha256": "bb7df6bb6e09f9986e0594ba531c19d4408dbab06889c870f96dca6b58cd5ae1",
-  "notes": "轮 232–237：画布左下角控制条收成胶囊、数字绘景部件六大类×八大场景原型拆解体系（含 90° 俯视地板材质与方舟全画幅）、暗银显影潮波列/不等距/泡沫带优化、资产工坊顶栏可搜索作品切换器与快捷导出 PSD 重构",
-  "published_at": "2026-12-06"
+  "version": "0.1.62",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.62/manju-studio-v0.1.62-win64.zip",
+  "sha256": "8b566a590e90eadac4c2b68a5255e5ee869ba6133a5f86bb4ed45ebb2b0fbd81",
+  "notes": "轮 238–239：暗银显影潮「蓝眼泪」冲滩与多孔沙滩吸收退潮升级（亮银保持纯银液波）+ 设置「界面与动效」Agent 接管动效三档预设（克制/标准/沉浸）、5 项精细滑块、涌潮触发时机与「试看一次涌潮」预览",
+  "published_at": "2026-12-07"
 }
