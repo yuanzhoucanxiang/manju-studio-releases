@@ -1,7 +1,7 @@
 {
-  "version": "0.1.62",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.62/manju-studio-v0.1.62-win64.zip",
-  "sha256": "8b566a590e90eadac4c2b68a5255e5ee869ba6133a5f86bb4ed45ebb2b0fbd81",
-  "notes": "轮 238–239：暗银显影潮「蓝眼泪」冲滩与多孔沙滩吸收退潮升级（亮银保持纯银液波）+ 设置「界面与动效」Agent 接管动效三档预设（克制/标准/沉浸）、5 项精细滑块、涌潮触发时机与「试看一次涌潮」预览",
-  "published_at": "2026-12-07"
+  "version": "0.1.63",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.63/manju-studio-v0.1.63-win64.zip",
+  "sha256": "66b1213f74da9e9109deed0aa40d7940d52730d13186fb10a5b2db543b7d0f56",
+  "notes": "轮 240–279:场景部件一致性线(部件四字段 tier/form/views_needed/anchor、多视角同批参考、彩色蒙版切件 extract-parts 免费接口、mask-plan 与 knolling-plan 提示词接口、部件抽屉「按蒙版切件」面板)+ 全站 UI 细节打磨二十九个维度(按钮比例 / 链接型按钮 / .tab 族同排规格 / 表单控件圆角 / 字号离群档 / 圆角体系 / 同行高度 / 间距 / 阴影 / 过渡时长 / 边框 / z-index / 焦点环 / 字重 / 字距 / 行高 / 图标尺寸 / 光标 / 缓动曲线 / 颜色 / 文本截断与溢出 / @media 断点 / CSS 重复与死代码 / !important / 文本伪元素 / 可点性 / 滚动条 / 表单禁用态 / 定位包含块 / 图片容器比例与 object-fit)。门禁:pytest 151 passed / UI 回归 39 截图 · 0 控制台错误 · 44 项检查 / 契约 202·23·21·12 / 品牌同源 / 三入口报价矩阵 全绿。",
+  "published_at": "2026-12-08"
 }
