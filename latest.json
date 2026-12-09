@@ -1,7 +1,7 @@
 {
-  "version": "0.1.64",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.64/manju-studio-v0.1.64-win64.zip",
-  "sha256": "4bdea11df53fe0e5d5b00352e0195a145c9efb3f39c49768704a8e263b92714d",
-  "notes": "轮 280 修复版:修复蒙版切件(extract-parts)多部件纵向重叠改走二维不重叠集群落点、修复资产详情抽屉切换节点时蒙版切件状态未重置串台，并收口 v0.1.63–v0.1.64 文档表格与发版摘要(补全轮 240–241 工坊 Agent 二维集群排布与实时协作增强)。门禁:pytest 152 passed / UI 回归 39 截图 · 0 控制台错误 · 44 项检查 / 契约 202·23·21·12 / 品牌同源 / 三入口报价矩阵全绿。",
-  "published_at": "2026-12-08"
+  "version": "0.1.65",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.65/manju-studio-v0.1.65-win64.zip",
+  "sha256": "fe9426b9c3e2c529fe4aa31c03b6ccf8d52b343bddac48c440c9c95c78ecec7c",
+  "notes": "轮 281: 部件多视角 view_id 与反正面锁定、场景原型房间名优先识别、90°去顶正俯视布局锚点一键创建与自动防泄漏挂载、view_metrics 16×9 结构差升级、部件充分拆解扩量(12项拆解/16项批建)",
+  "published_at": "2026-12-10"
 }
