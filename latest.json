@@ -1,7 +1,7 @@
 {
-  "version": "0.1.65",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.65/manju-studio-v0.1.65-win64.zip",
-  "sha256": "fe9426b9c3e2c529fe4aa31c03b6ccf8d52b343bddac48c440c9c95c78ecec7c",
-  "notes": "轮 281: 部件多视角 view_id 与反正面锁定、场景原型房间名优先识别、90°去顶正俯视布局锚点一键创建与自动防泄漏挂载、view_metrics 16×9 结构差升级、部件充分拆解扩量(12项拆解/16项批建)",
-  "published_at": "2026-12-10"
+  "version": "0.1.66",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.66/manju-studio-v0.1.66-win64.zip",
+  "sha256": "bc08ac7b2fa9682d0b31750e0335b6dc5a885013e1d8ffcd003fbe3d0f6f3560",
+  "notes": "轮 282-283 (v5.29-v5.30): 1) DMP 部件三项形态升级（做旧贴花正片叠底层 / 90°正交顶棚与吊灯解耦 / 室内窗外16:9满铺远景板 + Flat Albedo 与接缝规范）；2) 修复 gaps/create-drafts 覆写自定义 camera_spec（新增 yaw_deg 转向角与别名合并）、purpose 回写与母版旧机位句残留；3) 新增传统地编精拆模式（level_art 双档切换、基础无缝材质 / Trim Sheet 收口条带 / 标识贴花 / 小道具图集，批建上限 24）与零费用 PSD 图集自动切层（4条/10岛独立透明图层 + 满铺纯素材质防白底破洞）。",
+  "published_at": "2026-12-11"
 }
