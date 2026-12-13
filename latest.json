@@ -1,7 +1,7 @@
 {
-  "version": "0.1.67",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.67/manju-studio-v0.1.67-win64.zip",
-  "sha256": "34d847059ddc5c65dd617a25a7c3cd538ea4fe0b8eaf4e116a8201daa241d92d",
-  "notes": "轮 284-319 (v5.31-v5.32): 1) 全站键盘可达性与无障碍打磨（useFocusTrap/useMenuNav/skip-link/表单可访问名称/动态标题/错误播报）；2) 关系类型前后端文案统一为 改版派生/拼贴组合/视觉参考/配套道具/区域归属；3) 工坊抽屉 identity/data effect 拆分、异步防竞态、关系备注展示、variantNote 换节点重置与焦点不滚屏微修；4) 修复 .github/workflows/release.yml:91 secrets 语法错误，归档 29 份前端打磨文档至 docs/archive/frontend-polish/。",
+  "version": "0.1.68",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.68/manju-studio-v0.1.68-win64.zip",
+  "sha256": "ef22898e62e6db88ebcee0b98c1e6b58f2b957807656c2acfe7ee0de476e3373",
+  "notes": "地编精拆升级 LLM 语义拆解+规则骨架兜底；修复高密度场景截断与标识贴花浅阴影粘连切岛；大转角多机位自动前置 90° 俯视图锚点并强化 180° 反打朝向约束",
   "published_at": "2026-12-13"
 }
