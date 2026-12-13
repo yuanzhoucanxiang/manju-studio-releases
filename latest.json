@@ -1,7 +1,7 @@
 {
-  "version": "0.1.70",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.70/manju-studio-v0.1.70-win64.zip",
-  "sha256": "a0f236c6e7bcfebb297fba442bd6e2f62b66210bcc41829a03f1004303c0ab10",
-  "notes": "重构画面覆盖率优先高复用大块骨架(新增模块化楼体+双铺装无缝底材)；修复黑底滤色叠加、附墙件禁砖墙底与九宫格/多变体自动切岛边界",
+  "version": "0.1.71",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.71/manju-studio-v0.1.71-win64.zip",
+  "sha256": "d6befd4a7c985dd2c04487628d7c3ec6d6d3d40d9ebd543d19cec01254d27d27",
+  "notes": "建筑大块多机位衍生升级：新增左斜45°/右斜45°/低机位仰视(angle45_l/angle45_r/low45)；消除非正面建筑衍生正视图冲突并保持柱距进深与阳台厚度；工坊抽屉增一键建建筑3机位草稿",
   "published_at": "2026-12-13"
 }
