@@ -1,7 +1,7 @@
 {
-  "version": "0.1.69",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.69/manju-studio-v0.1.69-win64.zip",
-  "sha256": "ed904c00ed22e2ee5522018df97a5cebc9e69dd8f47bbb95838f6f1ea5ed4592",
-  "notes": "新增场景看图增量查漏补拆(视觉VLM优先+文本增量兜底)；升级图集自动切层支持两两柔影粘连二次拆岛(6/6满切)；工坊新增看图查漏补拆入口",
+  "version": "0.1.70",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.70/manju-studio-v0.1.70-win64.zip",
+  "sha256": "a0f236c6e7bcfebb297fba442bd6e2f62b66210bcc41829a03f1004303c0ab10",
+  "notes": "重构画面覆盖率优先高复用大块骨架(新增模块化楼体+双铺装无缝底材)；修复黑底滤色叠加、附墙件禁砖墙底与九宫格/多变体自动切岛边界",
   "published_at": "2026-12-13"
 }
