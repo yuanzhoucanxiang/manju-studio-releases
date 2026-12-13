@@ -1,7 +1,7 @@
 {
-  "version": "0.1.68",
-  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.68/manju-studio-v0.1.68-win64.zip",
-  "sha256": "ef22898e62e6db88ebcee0b98c1e6b58f2b957807656c2acfe7ee0de476e3373",
-  "notes": "地编精拆升级 LLM 语义拆解+规则骨架兜底；修复高密度场景截断与标识贴花浅阴影粘连切岛；大转角多机位自动前置 90° 俯视图锚点并强化 180° 反打朝向约束",
+  "version": "0.1.69",
+  "url": "https://github.com/yuanzhoucanxiang/manju-studio-releases/releases/download/v0.1.69/manju-studio-v0.1.69-win64.zip",
+  "sha256": "ed904c00ed22e2ee5522018df97a5cebc9e69dd8f47bbb95838f6f1ea5ed4592",
+  "notes": "新增场景看图增量查漏补拆(视觉VLM优先+文本增量兜底)；升级图集自动切层支持两两柔影粘连二次拆岛(6/6满切)；工坊新增看图查漏补拆入口",
   "published_at": "2026-12-13"
 }
